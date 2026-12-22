@@ -1,0 +1,3 @@
+# Reflection
+
+T7 was the hardest case because the table and sideboard have different delivery dates and the customer needs a separate decision for each item. The first full run failed T7 because the damage search missed return exceptions, so I added a second search for return eligibility. I also changed item matching to compare each part of the question separately so that a dining chair would not be selected just because it shared a word with a dining table. I could not measure live OpenAI reasoning errors without a configured key, though I tested the response guard with an intentionally unsupported model output. Before Maya deploys this bot, I would add authenticated sessions, test unfamiliar paraphrases and route ambiguous orders or missing evidence to customer care.

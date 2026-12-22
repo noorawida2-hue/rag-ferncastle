@@ -1,0 +1,5 @@
+# Preserve the source bytes checked by the notebook manifest on all platforms.
+* -text
+*.pdf binary
+*.png binary
+*.zip binary

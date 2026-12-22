@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env*
+*.pem
+*.crt
+*.key
+*.log
+*.sqlite*
+*.zip
+!Ferncastle_Colab_inputs.zip
+evidence/*.html
+.DS_Store
+Thumbs.db
+# Earlier planning and demo files remain in the workspace.
+architecture.md
+requirements.md
+roadmap.md
+Ferncastle_Stage_3.ipynb
